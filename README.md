@@ -4,7 +4,7 @@
 
 ai full-stack engineer at **mobiliz**, ankara. i like systems that reason — retrieval-augmented
 pipelines, vector stores, and the small unglamorous infrastructure that holds them together.
-python, typescript, java. i prefer writing code i'll still understand in six months.
+python, typescript, java.
 
 the through-line is data: how it moves, where it rests, what you ask of it.
 
@@ -25,15 +25,11 @@ flight. the short version:
 **at mobiliz** — ai features for fleet telematics. enterprise rag over geospatial data
 (gemma 3 27b via ollama, qdrant after migrating off faiss), websocket streams, jwt auth, leaflet
 dashboards, multi-container docker across fastapi · react · mongodb · clickhouse. currently
-standing up self-hosted inference on 3× l40s with vllm behind a litellm gateway.
+standing up self-hosted inference on 4× l40s with vllm behind a litellm gateway.
 
 **lifeos** — a personal assistant and command center i actually use daily. next.js + typescript,
 turso/drizzle, expo for ios. an mcp server exposing 104 tools, so external agents can drive it.
 live on the web, on testflight for ios.
-
-**ilkeros** — a second brain that compiles itself. session hooks write daily logs; a python
-compiler distills them nightly into a linked knowledge base. built because the system before it
-accumulated 306 session files and almost no actual knowledge.
 
 **before that** — backends at siemens (c# · .net core · angular), idvlabs (java, spring,
 time-series data), and commencis. multi-threaded async report pipelines with aop-based routing
