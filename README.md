@@ -13,7 +13,7 @@ the through-line is data: how it moves, where it rests, what you ask of it.
 ### now
 
 - **work** — rag pipelines over fleet telematics @ mobiliz
-- **building** — self-hosted llm inference: vllm + litellm gateway on 3× l40s
+- **building** — self-hosted llm inference: vllm + litellm gateway on 4× l40s
 - **learning** — deeper system design
 - **reading** — *the psychology of money*
 
